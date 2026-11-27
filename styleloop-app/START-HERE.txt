@@ -1,0 +1,16 @@
+STYLELOOP — FASHION SHOPPING APP DEMO
+
+1. Extract this ZIP file.
+2. Double-click "Start StyleLoop.bat". It opens the app in Chrome.
+3. Browse styles, choose sizes and colors, save favorites, and add products to your bag.
+4. Use demo checkout to see the order confirmation. It does not take payment.
+5. Click "Install app" when it appears, then confirm Install in Chrome.
+
+This demo has 98 fashion and lifestyle listings with viewable product photos,
+search, category and price filters, sorting, product detail, sizes, colors,
+wishlist, saved cart, and demo checkout. It is not connected to SHEIN, real
+accounts, payment, inventory or shipping. Product photos load from the internet.
+
+If Node.js is not installed, the launcher can extract the portable Node ZIP from
+Downloads when it is named node-v26.13.1-win-x64.zip.
+
